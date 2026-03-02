@@ -1,0 +1,10 @@
+# files
+test.jpg
+config.py
+image_index.faiss
+image_paths.json
+
+# folders
+.venv/*
+.vscode/*
+old/*

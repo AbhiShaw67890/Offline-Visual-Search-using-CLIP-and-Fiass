@@ -1,0 +1,5 @@
+streamlit
+faiss-cpu
+pillow
+tqdm
+git+https://github.com/openai/CLIP.git

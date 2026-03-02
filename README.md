@@ -70,7 +70,7 @@ Before running the application, make sure a `.config` file exists in the project
 
 ```ini
 ROOT_DIRS=C:\Users\YourName\Pictures,D:\Wallpapers   # for windows 
-ROOT_DIRS=/home/UserName/Pircture,/mnt/data/pictures # for linux and
+ROOT_DIRS=/home/UserName/Pircture,/mnt/data/pictures # for linux and MacOS
 INDEX_FILE=image_features.index
 PATHS_FILE=image_paths.json
 ```
@@ -106,4 +106,3 @@ This will automatically open the search app in a new tab in your web browser.
 * Type a description into the search bar (e.g., "a cat sitting on a couch").
 * Adjust the **Similarity score range** in the sidebar if you are getting too many or too few results.
 * Click **🔍 Preview** to view the full resolution and path, or **📂 Folder** to open the image directly in your computer's native file manager.
-

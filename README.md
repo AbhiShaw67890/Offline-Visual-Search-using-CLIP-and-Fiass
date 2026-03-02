@@ -56,7 +56,7 @@ streamlit run app.py
 
 Open the provided local URL in your browser to start searching!
 
-## Few Screen shots:
+## Here are a few screenshots:
 
 <img src="images/Screenshot_1.png" alt="Image 1 description" width="32%">
 <img src="images/Screenshot_2.png" alt="Image 2 description" width="32%">
